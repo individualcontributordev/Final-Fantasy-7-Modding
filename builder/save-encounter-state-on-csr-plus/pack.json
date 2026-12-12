@@ -13,7 +13,7 @@
     "1": "./layers/disc1.layer.json"
   },
   "discDigests": {
-    "1": "1dc2fb07f34719422f02fb27b8ddb7aef5d1179d1cad5431f93704872d4007e0"
+    "1": "0fb54dff8107edd513c0482fbf93cdc686ea30ee980e06236145cef11a77473c"
   },
-  "baseVersion": "1.0.0rc13"
+  "baseVersion": "1.0.0rc14"
 }

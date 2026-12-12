@@ -16,7 +16,7 @@
   "groupLabel": "Field Random Encounters",
   "optionLabel": "No Encs",
   "discDigests": {
-    "1": "de25325065acea153308c3172c8f1d11f9f14c428a63e7da076a3b334e7d106f"
+    "1": "be54af6522321a6b4b33d3049dddc3f70df322c2c7bc046b36b7c2716c9cefb8"
   },
-  "baseVersion": "1.0.0rc13"
+  "baseVersion": "1.0.0rc14"
 }
