@@ -701,9 +701,9 @@
       "groupLabel": "Field Random Encounters",
       "optionLabel": "No Encs",
       "discDigests": {
-        "1": "be54af6522321a6b4b33d3049dddc3f70df322c2c7bc046b36b7c2716c9cefb8"
+        "1": "d2b2715df6c9767648c0e5725efd40e41cc87217dcc361fe504f2ffc1f4daac3"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "enabled": true
     },
     {
@@ -723,7 +723,7 @@
       "discDigests": {
         "1": "cb10f34ee5010565e3acb2732a33894f707491dfd1b96a87aa15413c8a065d16"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "rate": 0,
       "groupLabel": "World Random Encounters",
       "optionLabel": "No Encs",
@@ -746,7 +746,7 @@
       "discDigests": {
         "1": "29b25e09b6665885758c11d0f22a0ad54292ea48e3a9763562b6e3ba435e1ceb"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "enabled": true
     },
     {
@@ -764,9 +764,9 @@
         "1": "./new-game-plus-on-csr-plus/layers/disc1.layer.json"
       },
       "discDigests": {
-        "1": "ad8436b6a3be7ecaa67bf64911c7ae2f716d1102896230583ed79f1b7498e06e"
+        "1": "b9d877905879a5e966cb5d39ad9a4818b6278e74fea18a7de262b613dcbf3898"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "enabled": true
     },
     {
@@ -784,9 +784,9 @@
         "1": "./save-encounter-state-on-csr-plus/layers/disc1.layer.json"
       },
       "discDigests": {
-        "1": "0fb54dff8107edd513c0482fbf93cdc686ea30ee980e06236145cef11a77473c"
+        "1": "e9d2706404dcefd0bd4f212c99f57da9265b1fa0b2a3cd0d93a7e2a7fe01674d"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "enabled": true
     },
     {
@@ -804,9 +804,9 @@
         "1": "./save-encounter-state-with-new-game-plus-on-csr-plus/layers/disc1.layer.json"
       },
       "discDigests": {
-        "1": "4592dc13fba745c050a906d15e0f8559d46d00901ab58e92c91511a977474de6"
+        "1": "09aa4e078a30498ffb502cdb43c29c6814bdb6ac44354c4f19bc05f4d3672180"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "hidden": true,
       "autoIncludeWhen": {
         "bases": [
@@ -834,9 +834,9 @@
         "1": "./party-recolor-on-csr-plus/layers/disc1.layer.json"
       },
       "discDigests": {
-        "1": "e98016f9a5d992edff06485919b47c88ed7f88e72013f4575ff8d7004d1b33b2"
+        "1": "4e088b282752ebb88a05518ed899ec72c45951f11fde566247db5cbbc76849f5"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "enabled": true
     },
     {
@@ -854,9 +854,9 @@
         "1": "./masamune-on-csr-plus/layers/disc1.layer.json"
       },
       "discDigests": {
-        "1": "0bc003a90411740b63e014b4844f999cec168064ee3e1fd1d96b0006aaed8a4f"
+        "1": "4c0ecd736ff902096f89ffa87171cba1bf68ca2a8b8cfbe71eedce48a8a83a29"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "enabled": true
     },
     {
@@ -874,9 +874,9 @@
         "1": "./party-recolor-with-masamune-on-csr-plus/layers/disc1.layer.json"
       },
       "discDigests": {
-        "1": "a64fe7424d5217f58e9f61df91d49260da28bf0b8621c282f72059c7ffa9e51e"
+        "1": "ad258294169233324e69756184fc12349a6d18db486899aa8ebd8374bbf1d1a0"
       },
-      "baseVersion": "1.0.0rc14",
+      "baseVersion": "1.0.0rc15",
       "hidden": true,
       "autoIncludeWhen": {
         "bases": [

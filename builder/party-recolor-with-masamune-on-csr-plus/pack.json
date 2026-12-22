@@ -13,9 +13,9 @@
     "1": "./layers/disc1.layer.json"
   },
   "discDigests": {
-    "1": "a64fe7424d5217f58e9f61df91d49260da28bf0b8621c282f72059c7ffa9e51e"
+    "1": "ad258294169233324e69756184fc12349a6d18db486899aa8ebd8374bbf1d1a0"
   },
-  "baseVersion": "1.0.0rc14",
+  "baseVersion": "1.0.0rc15",
   "hidden": true,
   "autoIncludeWhen": {
     "bases": [
